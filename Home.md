@@ -15,6 +15,9 @@ After completion the code will produce three files given in the Output directory
 
 
 
+This software is open source and we welcome community involvement. Any and all questions and/or comments are welcome. Please feel free to contact any of the developers below:
 
+Jeremy Tregloan-Reed, Universidad de Atacama: jeremy.tregloan-reed@uda.cl
+Edgar Ortiz, Universidad de Antofagasta: ed.ortizm@gmail.com
 
 
